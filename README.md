@@ -25,7 +25,8 @@ The business operates 20 outlets across eight cities, from Senopati to Pettarani
 7.  Are a few menu items driving most of the revenue?
 
 ### ❶Which-Outlets-has-the-Most-Highest-and-Lowest-Revenue?
-<img width="1280" height="720" alt="branch outlet" src="https://github.com/user-attachments/assets/94a9b9a0-023b-4400-9800-9ff846c6a4c8" />   <img width="1280" height="720" alt="branch revenue per month" src="https://github.com/user-attachments/assets/7de1657b-dba7-46ac-903b-94cfec669214" />
+<img width="1920" height="517" alt="Sedukopi (5)" src="https://github.com/user-attachments/assets/cf95ed86-fa3f-4754-a98d-661d0beb0f0e" />
+
 
 In the overall revenue ranking, Senopati takes the lead with Rp25.53 million, while the three newest outlets, Setia Budi Medan, Pettarani, and Margonda, sit at the bottom with Rp16-17 million each. However, all three only opened in 2023, giving them just 22-26 months of operating compared to the full 39-month period.
 
@@ -48,7 +49,24 @@ The gap between the best- and worst-selling items within each category is relati
 
 Gross margins are also remarkably consistent across all categories, hovering around 70%. This means servings contribute to gross profit at roughly the same rate, regardless of category.
 
+> Ten menu items never appeared in any recorded transaction, and all were marked as unavailable (is_available = false) in the menu database: Kopi Susu Gula Aren, Kopi Susu Pandan, Dirty Chai, Hazelnut Latte, French Press, Thai Tea, Jasmine Tea, Chicken Rice Bowl, Burger Beef Classic, and Banana Cake. Notably, this list includes Kopi Susu Gula Aren, a drink commonly considered a signature offering among local coffee shops.
 
+### ❸When is the busiest time?
+<img width="1080" height="720" alt="Peak Hour" src="https://github.com/user-attachments/assets/e3663e76-f007-41f6-a063-e7e4a8eb3255" />
+<img width="1785" height="352" alt="Sedukopi (6)" src="https://github.com/user-attachments/assets/8f44ad38-1b78-4944-8cec-90fd9d68b5ba" />
 
+The sales pattern is remarkably consistent, with three distinct peak periods: morning (07:00–09:00), lunchtime (12:00–14:00), and after-work hours (17:00–20:00). Together, these seven hours account for 77.4% of total orders and 77.6% of revenue.
+
+During peak hours, an average of approximately 550 orders is recorded per hour, compared to just 125 during quieter periods, making peak-hour activity roughly 4.4 times higher.
+
+Day of the week has relatively little impact on sales. Sunday leads with 760 orders, only 7.5% more than Monday's 707 orders.
+
+The category mix also remains stable throughout the day, with Coffee consistently accounting for 35–38% of servings. This suggests that ingredient preparation does not need to vary significantly by time of day; the main adjustment should be in preparation volume to accommodate changing demand.
+
+<img width="807" height="418" alt="tabel rawan sibuk" src="https://github.com/user-attachments/assets/9b52608e-3924-4e70-92e7-0cf9609324c1" />
+
+> Seven outlets have only one active barista: Blok M, Riau, Tunjungan, Darmo, Polonia, Setia Budi Medan, and Margonda. With three distinct peak periods spread across a 13-hour operating window (07:00–20:00), a single barista cannot realistically cover all shifts.
+> Staffing distribution is also uneven across certain outlets. Setia Budi Medan, for example, has three supervisors for every one barista, while Darmo has two managers for a single barista.
+> This highlights a potential operational bottleneck: staffing capacity during peak hours may be one of Sedukopi's main constraints on handling customer demand.
 
 
