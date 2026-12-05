@@ -15,11 +15,11 @@ Of the 20 outlets, 18 recorded transactions, while 70 out of 80 menu items were 
 
 | File | Description |
 |---|---|
-| [`menu_items.csv`](data/menu_items.csv) | Contains menu item information, including item names, categories, selling prices, cost prices, availability status, and calorie counts. Used for menu performance, pricing, and profitability analysis. |
-| [`order_details.csv`](data/order_details.csv) | Contains individual transaction details, including order IDs, menu item IDs, quantities, unit prices, subtotals, and order notes. Used to analyze product sales, transaction composition, and purchasing patterns. |
-| [`orders.csv`](data/orders.csv) | Contains transaction records, including order dates, times, outlet IDs, total amounts, payment methods, order types, and staff IDs. Used for sales performance, revenue trends, and transaction analysis. |
-| [`outlets.csv`](data/outlets.csv) | Contains outlet information, including outlet names, locations, addresses, managers, opening dates, operational status, and seating capacity. Used for outlet performance and operational analysis. |
-| [`staff.csv`](data/staff.csv) | Contains employee records, including staff names, roles, assigned outlets, hiring dates, monthly salaries, and employment status. Used for workforce and staffing analysis. |
+| [`menu_items.csv`](main/menu_items.csv) | Contains menu item information, including item names, categories, selling prices, cost prices, availability status, and calorie counts. Used for menu performance, pricing, and profitability analysis. |
+| [`order_details.csv`](main/order_details.csv) | Contains individual transaction details, including order IDs, menu item IDs, quantities, unit prices, subtotals, and order notes. Used to analyze product sales, transaction composition, and purchasing patterns. |
+| [`orders.csv`](main/orders.csv) | Contains transaction records, including order dates, times, outlet IDs, total amounts, payment methods, order types, and staff IDs. Used for sales performance, revenue trends, and transaction analysis. |
+| [`outlets.csv`](main/outlets.csv) | Contains outlet information, including outlet names, locations, addresses, managers, opening dates, operational status, and seating capacity. Used for outlet performance and operational analysis. |
+| [`staff.csv`](main/staff.csv) | Contains employee records, including staff names, roles, assigned outlets, hiring dates, monthly salaries, and employment status. Used for workforce and staffing analysis. |
 
 
 ## ❓The-Business-Question
