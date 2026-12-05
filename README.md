@@ -44,6 +44,8 @@ Two other outlets, Sudirman Jogja and Panakkukang, were temporarily closed and r
 >[!NOTE]
 > The average receipt value is fairly consistent across all outlets (ranging from IDR 72.6 thousand in Darmo to IDR 84.3 thousand in Tunjungan). Therefore, what distinguishes top-performing outlets from underperforming ones is the volume of incoming orders, rather than the size of individual customer purchases. New outlets outside of Jakarta are attracting orders at a faster rate than long-established flagship locations in Central Jakarta.
 
+> If average order values are similar across outlets, the next question is: **what are customers actually ordering? Which menu items are the most popular among them?**
+
 ### ❷Which-Menus-are-the-Best-Sellers-for-each-Category?
 <img width="1920" height="999" alt="Sedukopi (4)" src="https://github.com/user-attachments/assets/b6be5294-070c-4007-b98b-c424a18dce5e" />
 
