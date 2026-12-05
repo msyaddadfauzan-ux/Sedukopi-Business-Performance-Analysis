@@ -13,7 +13,14 @@ Of the 20 outlets, 18 recorded transactions, while 70 out of 80 menu items were 
 ## 🛢Database-Scheme
 <img width="857" height="571" alt="Sedukopi (3)" src="https://github.com/user-attachments/assets/d438ce75-a4c1-4bf8-be13-d4534dc4fdd3" />
 
-The business operates 20 outlets across eight cities, from Senopati to Pettarani. The dataset covers 5,000 transactions and 8,123 order-item records between January 2022 and March 2025, alongside supporting data on 20 outlets, 120 employees, and 80 menu items. Before the analysis, the data was thoroughly validated to ensure consistency and reliability. Transaction totals matched the sum of their respective item subtotals, recorded selling prices aligned with the menu prices, and no transactions were found before the respective outlets began operating.
+| File | Description |
+|---|---|
+| `menu_items.csv` | Contains menu item information, including item names, categories, selling prices, cost prices, availability status, and calorie counts. Used for menu performance, pricing, and profitability analysis. |
+| `order_details.csv` | Contains individual transaction details, including order IDs, menu item IDs, quantities, unit prices, subtotals, and order notes. Used to analyze product sales, transaction composition, and purchasing patterns. |
+| `orders.csv` | Contains transaction records, including order dates, times, outlet IDs, total amounts, payment methods, order types, and staff IDs. Used for sales performance, revenue trends, and transaction analysis. |
+| `outlets.csv` | Contains outlet information, including outlet names, locations, addresses, managers, opening dates, operational status, and seating capacity. Used for outlet performance and operational analysis. |
+| `staff.csv` | Contains employee records, including staff names, roles, assigned outlets, hiring dates, monthly salaries, and employment status. Used for workforce and staffing analysis. |
+
 
 ## ❓The-Business-Question
 1. Which Branch has the Highest and Lowest Income?
